@@ -1,3 +1,5 @@
+
+
 # Sonic-Pad-BIQU-B1
 Customisation of the Creality Printer.cfg for the BIQU B1 running Klipper via the Creality Sonic Pad
 
@@ -124,7 +126,7 @@ gcode:
  G1 X-4 Y117 Z40 F3000
  M83                   # Put the extruder into relative mode
  G92 E0.0              # Reset the extruder so that it thinks it is at position zero
- G1 E100 F350          # Move the extruder forward 50mm at a speed of 6mm/s ro Purge Filament
+ G1 E100 F350          # Move the extruder forward 100mm at a speed of 6mm/s ro Purge Filament
  G1 E-3 F350           # Move the extruder backward 3mm at a speed of 6mm/s to prevent oozing
  G92 E0.0              # Reset the extruder again
 # M104 S0              # Turn off Extruder
